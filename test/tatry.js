@@ -14,7 +14,7 @@ test('tatry', async t => {
       await request('/api/v1/lookup?locations=40.483468,-106.827126|40.5,-106.1|40.8,-106.9')
         .expectHeader('Content-Type', 'application/json; charset=utf-8')
         .expectHeader('Content-Length', '187')
-        .expectHeader('ETag', '"bb-om3Uf+cI6lz8xEaVNPn1nWf0fjw"')
+        .expectHeader('ETag', '"5r~2SgkLapxV2YxttzcLkOM2HmE6MlfPaazPhCIZVGGdeg"')
         .expectHeader('Server-Timing', /total.+, lookup.+/)
         .expectStatus(200)
         .expectBody({
@@ -30,7 +30,7 @@ test('tatry', async t => {
       await request('/api/v1/lookup?locations=40.483468,-106.827126|40.5,-106.1|40.8,-106.9', {
         cache: 'no-cache', // HACK: fetch sets 'Cache-Control' to 'no-cache' otherwise
         headers: {
-          'If-None-Match': '"bb-om3Uf+cI6lz8xEaVNPn1nWf0fjw"',
+          'If-None-Match': '"5r~2SgkLapxV2YxttzcLkOM2HmE6MlfPaazPhCIZVGGdeg"',
           Accept: 'application/json'
         }
       }).expectStatus(304);
@@ -85,7 +85,7 @@ test('tatry', async t => {
       })
         .expectHeader('Content-Type', 'application/json; charset=utf-8')
         .expectHeader('Content-Length', '139')
-        .expectHeader('ETag', '"8b-7qj+jGWXNhf1LTbAVypElfOgubc"')
+        .expectHeader('ETag', '"4b~8G0PJ7wTF_XWHS6tIRnOj_nyEABJa_8sw2Tb3GJcyfE"')
         .expectHeader('Server-Timing', /total.+, lookup.+/)
         .expectStatus(200)
         .json();
@@ -100,7 +100,7 @@ test('tatry', async t => {
       await request('/api/v2/lookup?lls=-106.827126,40.483468|-106.1,40.5|-106.9,40.8', {
         cache: 'no-cache', // HACK: fetch sets 'Cache-Control' to 'no-cache' otherwise
         headers: {
-          'If-None-Match': '"8b-7qj+jGWXNhf1LTbAVypElfOgubc"',
+          'If-None-Match': '"4b~8G0PJ7wTF_XWHS6tIRnOj_nyEABJa_8sw2Tb3GJcyfE"',
           Accept: 'application/json'
         }
       }).expectStatus(304);

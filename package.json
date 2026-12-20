@@ -38,7 +38,7 @@
     "@pirxpilot/server-timings": "~2",
     "bytes": "~3",
     "debug": "~4",
-    "etag": "^1.8.1",
+    "etag": "~2",
     "flatbush": "~4",
     "fresh": "^0.5.2",
     "lru-cache": "~11",

@@ -1,6 +1,13 @@
 {
-  "$schema": "node_modules/@biomejs/biome/configuration_schema.json",
-  "assist": { "actions": { "source": { "organizeImports": "on" } } },
+  "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
+  "assist": {
+    "actions": {
+      "source": {
+        "organizeImports": "on",
+        "useSortedPackageJson": "on"
+      }
+    }
+  },
   "vcs": {
     "enabled": true,
     "clientKind": "git",
@@ -11,23 +18,44 @@
   },
   "formatter": {
     "enabled": true,
-    "useEditorconfig": true
+    "useEditorconfig": true,
+    "lineWidth": 120
   },
   "javascript": {
     "formatter": {
       "quoteStyle": "single",
       "trailingCommas": "none",
-      "arrowParentheses": "asNeeded",
-      "lineWidth": 120
+      "arrowParentheses": "asNeeded"
+    }
+  },
+  "json": {
+    "formatter": {
+      "expand": "always"
+    }
+  },
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    }
+  },
+  "yaml": {
+    "formatter": {
+      "quoteStyle": "single"
     }
   },
   "linter": {
     "enabled": true,
+    "domains": {
+      "project": "recommended"
+    },
     "rules": {
-      "recommended": true,
+      "preset": "recommended",
       "correctness": {
+        "noUndeclaredDependencies": "error",
         "noUndeclaredVariables": "error",
-        "noUnusedVariables": "error"
+        "noUnusedVariables": "error",
+        "useImportExtensions": "error",
+        "useJsonImportAttributes": "error"
       },
       "complexity": {
         "noForEach": "off",
@@ -37,8 +65,9 @@
         "useDefaultParameterLast": "error",
         "useSingleVarDeclarator": "error",
         "noUnusedTemplateLiteral": "error",
-        "useNumberNamespace": "error",
-        "noUselessElse": "error"
+        "noUselessElse": "error",
+        "useBlockStatements": "error",
+        "useNumberNamespace": "error"
       },
       "suspicious": {
         "noAssignInExpressions": "off",
@@ -48,9 +77,16 @@
   },
   "overrides": [
     {
-      "includes": ["**/benchmark/**"],
+      "includes": [
+        "**/benchmark/**"
+      ],
       "javascript": {
-        "globals": ["before", "set", "suite", "bench"]
+        "globals": [
+          "before",
+          "set",
+          "suite",
+          "bench"
+        ]
       }
     }
   ]

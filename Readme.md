@@ -1,6 +1,5 @@
 [![NPM version][npm-image]][npm-url]
 [![Build Status][build-image]][build-url]
-[![Dependency Status][deps-image]][deps-url]
 
 # tatry
 
@@ -109,7 +108,3 @@ MIT © [Damian Krzeminski](https://pirxpilot.me)
 
 [build-url]: https://github.com/mapwhit/tatry/actions/workflows/check.yaml
 [build-image]: https://img.shields.io/github/actions/workflow/status/mapwhit/tatry/check.yaml?branch=main
-
-[deps-image]: https://img.shields.io/librariesio/release/npm/tatry
-[deps-url]: https://libraries.io/npm/tatry
-

@@ -30,8 +30,8 @@ importers:
         specifier: ~4
         version: 4.5.1
       fresh:
-        specifier: ^0.5.2
-        version: 0.5.2
+        specifier: ~3
+        version: 3.0.0
       lru-cache:
         specifier: ~11
         version: 11.5.1
@@ -150,9 +150,9 @@ packages:
   flatqueue@3.0.0:
     resolution: {integrity: sha512-y1deYaVt+lIc/d2uIcWDNd0CrdQTO5xoCjeFdhX0kSXvm2Acm0o+3bAOiYklTEoRyzwio3sv3/IiBZdusbAe2Q==}
 
-  fresh@0.5.2:
-    resolution: {integrity: sha512-zJ2mQYM18rEFOudeV4GShTGIQ7RbzA7ozbU9I/XBpm7kqgMywgmylMwXHxZJmkVoYkna9d2pVXVXPdYTP9ej8Q==}
-    engines: {node: '>= 0.6'}
+  fresh@3.0.0:
+    resolution: {integrity: sha512-fy/52mIkHdrocRiOmCKplEWYp3BMt0wW1vNtJPkdX/MNaAIlnD3wqG5z+/pLU5EsUdn2i0HXjjdb0mkGGElK0Q==}
+    engines: {node: '>=22'}
 
   lru-cache@11.5.1:
     resolution: {integrity: sha512-RPimw/7aMdv2oqRrxKwvZXcPfwBrn/JZ2xYcY9Hus/6LaS3VOAKVWKWgNLCFSiOm1ESXinjsDlidVU7JlnCN2A==}
@@ -247,7 +247,7 @@ snapshots:
 
   flatqueue@3.0.0: {}
 
-  fresh@0.5.2: {}
+  fresh@3.0.0: {}
 
   lru-cache@11.5.1: {}
 
